@@ -102,6 +102,7 @@
 - [intune-win32app-deployment](https://github.com/ssgrummons/intune-win32app-deployment) - Automatically package and deploy Win32 Apps using simple configuration files.
 - [Intune-Win32App-Library](https://github.com/hudsonm62/Intune-Win32App-Library) - Community library of pre-packaged Intune Win32 Apps.
 - [Intune_Win32Apps](https://github.com/EkTanjiro/Intune_Win32Apps) - Custom Win32Apps collection.
+- [NorahPacker](https://norahpacker.com/) - Windows GUI tool that packages MSI and EXE installers into Intune Win32 apps: builds the .intunewin, generates install/uninstall commands and detection rules, and smoke-tests packages in Windows Sandbox before upload. Closed source; free 30-day evaluation tier.
 
 ---
 
