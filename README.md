@@ -1,5 +1,7 @@
 # Awesome Intune [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 > A curated list of awesome Microsoft Intune resources, tools, scripts, and utilities.
 
 [Microsoft Intune](https://docs.microsoft.com/en-us/mem/intune/) is a cloud-based service that focuses on mobile device management (MDM) and mobile application management (MAM).
