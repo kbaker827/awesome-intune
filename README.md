@@ -114,6 +114,7 @@
 - [intune_win32_background](https://github.com/oliverfarthing/intune_win32_background) - Imitates Intune PersonalizationCSP policy on devices without native support (Windows 10 Pro & Business).
 - [Intune-Endpoint-Management-Lab](https://github.com/marcelewisjr/Intune-Endpoint-Management-Lab) - Collection of configuration profiles, deployment scripts, and endpoint security policies.
 - [Intune_Content](https://github.com/sandeepsharma69618/Intune_Content) - Intune related content for validating configuration profiles.
+- [ZeroLog Policy Converter](https://github.com/ZerologCH/policy-converter) - Local-first Rust/WebAssembly converter from Windows Group Policy (GPO) to Microsoft Intune Settings Catalog JSON and PowerShell DSC with RSoP precedence auditing.
 
 ---
 
